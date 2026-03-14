@@ -1,6 +1,32 @@
-# ControlProduccionV10
+# Sistema de Gestión
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
+Este proyecto es una aplicación Angular que implementa el patrón MVC para gestionar tanto Órdenes de Producción como Salas de Reunión y sus reservas.
+
+## Características
+
+### Módulo de Control de Producción
+- Gestión de órdenes de producción con validaciones de capacidad y mantenimiento.
+- Estados: pendiente, en proceso, finalizada.
+- Eficiencia y porcentaje de uso.
+
+### Módulo de Salas de Reunión
+- Gestión de salas con atributos como nombre, capacidad, ubicación y disponibilidad.
+- Sistema de reservas con validaciones de horario y conflictos.
+- Creación de nuevas salas y reservas.
+
+## Reglas de Negocio
+
+### Producción
+- No iniciar si excede capacidad o máquina en mantenimiento.
+- Eficiencia baja si cantidad > 400.
+
+### Salas de Reunión
+- Capacidad > 0, disponible=false si en mantenimiento.
+- Reservas: hora inicio < fin, 08:00-18:00, sala disponible, sin conflictos.
+
+## Navegación
+- Menú superior para alternar entre módulos.
+- Rutas: `/produccion` y `/salas`.
 
 ## Development server
 
@@ -8,6 +34,9 @@ To start a local development server, run:
 
 ```bash
 ng serve
+```
+
+Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 ```
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.

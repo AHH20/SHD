@@ -1,0 +1,13 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">{{ title }}</a>
+    <div class="navbar-nav">
+      <a class="nav-link" routerLink="/produccion" routerLinkActive="active">Control de Producción</a>
+      <a class="nav-link" routerLink="/salas" routerLinkActive="active">Salas de Reunión</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid">
+  <router-outlet></router-outlet>
+</div>
